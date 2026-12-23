@@ -20,29 +20,21 @@
     "short-uuid": "^4.2.2"
   },
   "overrides": {
-    "@aws-amplify/sandbox@1": {
-      "glob": "^14.0.2"
-    },
+    "glob@>=9 <14.0.2": "^14.0.2",
     "@typescript-eslint/typescript-estree@7": {
-      "minimatch": "^11.0.1"
-    },
-    "style-dictionary@3": {
-      "glob": "^14.0.2"
-    },
-    "sucrase@3": {
-      "glob": "^14.0.2"
+      "minimatch": "^11.0.10"
     },
     "fast-xml-parser": "^5.12.0",
     "handlebars": "4.7.10",
     "@graphql-tools/utils": "^12.1.0",
     "immutable@<3.8.4": "^3.8.4",
-    "mysql2@<3.22.0": "^3.22.0",
+    "mysql2@<3.25.0": "^3.25.0",
     "tmp@<0.2.6": "^0.2.6",
     "picomatch@<2.3.2": "^2.3.2",
     "lodash": "^4.18.0",
     "@graphql-tools/schema": "^10.1.5",
     "@graphql-tools/merge": "^9.2.8",
-    "postcss-selector-parser": "^7.1.6",
+    "postcss-selector-parser": "^7.1.8",
     "uuid": "^11.1.1",
     "csv-parse": "^7.0.2",
     "@smithy/config-resolver": "^4.4.0",
@@ -59,7 +51,7 @@
     "@vitejs/plugin-react": "^4.3.1",
     "autoprefixer": "^10.4.20",
     "aws-cdk": "^2.1149.0",
-    "aws-cdk-lib": "^2.278.0",
+    "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.3.0",
     "esbuild": "^0.25.12",
     "eslint": "^8.57.0",
