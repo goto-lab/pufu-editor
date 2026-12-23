@@ -34,12 +34,12 @@
   },
   "overrides": {
     "@typescript-eslint/typescript-estree@7": {
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.10"
     },
     "sucrase@3": {
       "glob": "^14.0.2"
     },
     "picomatch@<2.3.2": "^2.3.2",
-    "postcss-selector-parser": "^7.1.6"
+    "postcss-selector-parser": "^7.1.8"
   }
 }
